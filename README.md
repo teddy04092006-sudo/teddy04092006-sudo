@@ -70,12 +70,20 @@ off_screen:
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=teddy04092006-sudo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&v=2" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=teddy04092006-sudo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage&v=4" />
   <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=teddy04092006-sudo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&v=2" />
 </div>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=teddy04092006-sudo&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&v=2" />
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./dist/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./dist/github-snake.svg" />
+    <img alt="github contribution grid snake animation" src="./dist/github-snake.svg" />
+  </picture>
 </div>
 
 
