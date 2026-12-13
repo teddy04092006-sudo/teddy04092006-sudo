@@ -1,9 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=200&section=header&text=Hi%20there,%20I'm%20Thanh%20Duong!&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Backend%20%26%20Data%20Engineering%20%7C%20Distributed%20Systems&descAlignY=60&descSize=17&animation=fadeIn" width="100%" />
+  <img src="./banner.svg" width="100%" alt="Thanh Duong Banner" />
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Software+Engineering+Student+%40+UTC;Backend+Developer+(.NET+%E2%80%A2+Java+%E2%80%A2+Go+%E2%80%A2+Python);Database+%26+Distributed+Systems+Builder;Badminton+Enthusiast+%26+E-Commerce+Builder" alt="Typing SVG" />
-  </a>
+  <br /><br />
 
   <p>
     <img src="https://komarev.com/ghpvc/?username=teddy04092006-sudo&label=Profile%20Views&color=0284c7&style=for-the-badge" alt="Profile Views" />
@@ -83,5 +81,3 @@ off_screen:
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=teddy04092006-sudo&bg_color=0d1117&color=38bdf8&line=0284c7&point=ffffff&area=true&hide_border=true" width="100%" />
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1e3a8a,100:0f172a&height=100&section=footer" width="100%" />
