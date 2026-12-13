@@ -79,5 +79,5 @@ off_screen:
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=teddy04092006-sudo&bg_color=0d1117&color=38bdf8&line=0284c7&point=ffffff&area=true&hide_border=true" width="100%" />
+  <img src="https://github-profile-trophy.vercel.app/?username=teddy04092006-sudo&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" width="100%" />
 </div>
