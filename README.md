@@ -78,6 +78,4 @@ off_screen:
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=teddy04092006-sudo&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" />
 </div>
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=teddy04092006-sudo&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=6" width="100%" />
-</div>
+
