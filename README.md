@@ -70,8 +70,8 @@ off_screen:
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://TEN-PROJECT-CUA-BAN.vercel.app/api?username=teddy04092006-sudo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage" />
-  <img height="175" src="https://TEN-PROJECT-CUA-BAN.vercel.app/api/top-langs/?username=teddy04092006-sudo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=teddy04092006-sudo&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage&v=4" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=teddy04092006-sudo&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&v=2" />
 </div>
 
 <div align="center">
