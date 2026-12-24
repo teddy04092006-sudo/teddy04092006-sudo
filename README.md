@@ -76,10 +76,10 @@ off_screen:
 
 <div align="center">
   <a href="https://github.com/teddy04092006-sudo/ShieldGate">
-    <img src="https://github-readme-stats-ten-blue-78.vercel.app/api/pin/?username=teddy04092006-sudo&repo=ShieldGate&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" alt="ShieldGate" />
+    <img src="https://github-readme-stats-ten-blue-78.vercel.app/api/pin/?username=teddy04092006-sudo&repo=ShieldGate&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&v=2" alt="ShieldGate" />
   </a>
   <a href="https://github.com/teddy04092006-sudo/SchemaFlow">
-    <img src="https://github-readme-stats-ten-blue-78.vercel.app/api/pin/?username=teddy04092006-sudo&repo=SchemaFlow&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8" alt="SchemaFlow" />
+    <img src="https://github-readme-stats-ten-blue-78.vercel.app/api/pin/?username=teddy04092006-sudo&repo=SchemaFlow&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&v=2" alt="SchemaFlow" />
   </a>
   <br />
   <a href="https://github.com/teddy04092006-sudo/OrbitDefense">
